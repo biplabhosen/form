@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <form action="" id="form">
+        <h3>Form Validation</h3>
+        <label for="name">Enter Your Name:</label>
+        <input type="text" name="name" id="name" onblur="Form.nameValidation()"><br>
+        <p class="namevalidation">Please enter valid name</p><br>
+
+        <label for="email">Enter Your Email:</label>
+        <input type="text" name="email" id="email" onblur="Form.emailValidation()"><br><br>
+        <p class="emailvalidation">Please enter valid email</p>
+
+        <label for="phone">Enter Your Phone Number:</label>
+        <input type="number" name="phone" id="phone" onblur="Form.phoneValidation()"><br>
+        <p class="phonevalidation">Please enter valid Phone Number</p>
+
+        <label >Gender:</label>
+        <label for="male">
+            <input type="radio" name="gender" value="Male" id="male">Male
+        </label>
+        <label for="female">
+            <input type="radio" name="gender" value="Female" id="female">Female
+        </label>
+        <br><br>
+        <label for="city">Select Your City:</label>
+        <select name="city" id="city">
+            <option value="Dhaka">Dhaka</option>
+            <option value="Dhaka">Khulna</option>
+            <option value="Dhaka">Rajshahi</option>
+            <option value="Dhaka">Sylhet</option>
+        </select>
+        <br><br>
+
+        <label >Select Subject:</label>
+        <label for="Bangla"><input type="checkbox" name="subject" id="Bangla" value="Bangla">Bangla</label>
+        <label for="English"><input type="checkbox" name="subject" id="English" value="English">English</label>
+        <label for="Math"><input type="checkbox" name="subject" id="Math" value="Math">Math</label>
+        <label for="Physics"><input type="checkbox" name="subject" id="Physics" value="Physics">Physics</label>
+
+        <label for="comment">Comment:</label>
+        <textarea name="comment" id="comment"></textarea><br>
+
+        <button type="submit" name="submit">Submit</button>
+
+    </form>
+
+    <script src="form.js"></script>
+    <script>
+        Form.formSubmit();
+    </script>
+</body>
+</html>

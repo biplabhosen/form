@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    color: red;
+    display: none;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f5f6fa;
+}
+form {
+  width: 500px;
+  padding: 30px 40px;
+  background-color: #fff;
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+}
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 6px;
+}
+
+input[type="number"],input[type="text"],textarea,select {
+  width: 100%;
+  padding: 10px;
+  
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(55, 55, 236);
+
+}
